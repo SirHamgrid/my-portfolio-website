@@ -1,0 +1,34 @@
+{
+  "files": {
+    "main.css": "/my-portfolio-website/static/css/main.e3bbc87b.css",
+    "main.js": "/my-portfolio-website/static/js/main.fc316bfc.js",
+    "static/js/453.561a5237.chunk.js": "/my-portfolio-website/static/js/453.561a5237.chunk.js",
+    "static/media/color-sharp.png": "/my-portfolio-website/static/media/color-sharp.bea361cfef80fefc2d1e.png",
+    "static/media/color-sharp2.png": "/my-portfolio-website/static/media/color-sharp2.c87586c6c2f549cb4aa6.png",
+    "static/media/contact-img.png": "/my-portfolio-website/static/media/contact-img.39cd4206373174375666.png",
+    "static/media/banner-bg.png": "/my-portfolio-website/static/media/banner-bg.cc1273af450504afe755.png",
+    "static/media/header-img.svg": "/my-portfolio-website/static/media/header-img.84bf93eb20488a753440bf83d27db7bb.svg",
+    "static/media/project-img1.jpg": "/my-portfolio-website/static/media/project-img1.c8895c59f5d15a15af04.jpg",
+    "static/media/CV.pdf": "/my-portfolio-website/static/media/CV.0ae528c6cd97bdb87b32.pdf",
+    "static/media/project-img3.webp": "/my-portfolio-website/static/media/project-img3.aff4f1138e480561791a.webp",
+    "static/media/project-img2.webp": "/my-portfolio-website/static/media/project-img2.99b037ce1530968b0ebd.webp",
+    "static/media/revicons.eot": "/my-portfolio-website/static/media/revicons.a77de540a38981833f9e.eot",
+    "static/media/revicons.ttf": "/my-portfolio-website/static/media/revicons.57fd05d4ae650374c8de.ttf",
+    "static/media/revicons.woff": "/my-portfolio-website/static/media/revicons.e8746a624ed098489406.woff",
+    "static/media/meter2.svg": "/my-portfolio-website/static/media/meter2.1b8f416eccd1ee162218b8528a1c5cdc.svg",
+    "static/media/meter1.svg": "/my-portfolio-website/static/media/meter1.c4085ff859afbd8488e9da47d4953850.svg",
+    "static/media/meter3.svg": "/my-portfolio-website/static/media/meter3.2201f7e4df22bc4b08180210474f28cc.svg",
+    "static/media/logo.svg": "/my-portfolio-website/static/media/logo.eaf3c0bc058e0ed6471ba20dc0af6da2.svg",
+    "static/media/nav-icon3.svg": "/my-portfolio-website/static/media/nav-icon3.08b285abb8e118b52637efa5d65c5367.svg",
+    "index.html": "/my-portfolio-website/index.html",
+    "static/media/nav-icon1.svg": "/my-portfolio-website/static/media/nav-icon1.721d5414c26365f117e71d46b6641cb2.svg",
+    "static/media/nav-icon2.svg": "/my-portfolio-website/static/media/nav-icon2.178f497aa17b70c42df2a1a8c926ed01.svg",
+    "main.e3bbc87b.css.map": "/my-portfolio-website/static/css/main.e3bbc87b.css.map",
+    "main.fc316bfc.js.map": "/my-portfolio-website/static/js/main.fc316bfc.js.map",
+    "453.561a5237.chunk.js.map": "/my-portfolio-website/static/js/453.561a5237.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e3bbc87b.css",
+    "static/js/main.fc316bfc.js"
+  ]
+}
